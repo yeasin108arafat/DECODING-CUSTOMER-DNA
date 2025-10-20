@@ -1,0 +1,47 @@
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueMedium.woff2) format('woff2'),url(../fonts/HelveticaNeueMedium.woff) format('woff');font-weight:500;font-style:normal}
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueBold.woff2) format('woff2'),url(../fonts/HelveticaNeueBold.woff) format('woff');font-weight:700;font-style:normal}
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueBold.woff2) format('woff2'),url(../fonts/HelveticaNeueBold.woff) format('woff');font-weight:700;font-style:normal}
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueLight.woff2) format('woff2'),url(../fonts/HelveticaNeueLight.woff) format('woff');font-weight:300;font-style:normal}
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueLight.woff2) format('woff2'),url(../fonts/HelveticaNeueLight.woff) format('woff');font-weight:300;font-style:normal}
+@font-face{font-family:HelveticaNeue;src:url(../fonts/HelveticaNeueMedium.woff2) format('woff2'),url(../fonts/HelveticaNeueMedium.woff) format('woff');font-weight:500;font-style:normal}
+@font-face{font-family:'DIN Condensed';src:url(../fonts/DINCondensed-Bold.woff2) format('woff2'),url(../fonts/DINCondensed-Bold.woff) format('woff');font-weight:700;font-style:normal}
+@font-face{font-family:'Gill Sans';src:url(../fonts/GillSans-MediumItalic.woff2) format('woff2'),url(../fonts/GillSans-MediumItalic.woff) format('woff');font-weight:500;font-style:italic}
+@font-face{font-family:'Gill Sans';src:url(../fonts/GillSans-Medium.woff2) format('woff2'),url(../fonts/GillSans-Medium.woff) format('woff');font-weight:500;font-style:normal}
+@font-face{font-family:'Gill Sans';src:url(../fonts/GillSans-CondensedRegular.woff2) format('woff2'),url(../fonts/GillSans-CondensedRegular.woff) format('woff');font-weight:400;font-style:normal}
+@font-face{font-family:'Gill Sans';src:url(../fonts/GillSans-Light.woff) format('woff2'),url(../fonts/GillSans-Light.woff2) format('woff');font-weight:400;font-style:normal}
+*{margin:0;padding:0}
+body{font-family:HelveticaNeue}
+ul{list-style:none;margin:0!important}
+a{text-decoration:none!important;display:inline-block}
+img{max-width:100%}
+button:focus{outline:0}
+h1,h2,h3,h4,h5,h6{margin:0}
+h2{font-family:'DIN Condensed'}
+p{font-size:17px;line-height:26px;margin:0;font-weight:300}
+.sec-padd-60{padding-top:60px;padding-bottom:60px}
+.sec-padd-80{padding-top:80px;padding-bottom:80px}
+.d-flex{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center}
+.d-flex-2{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center}
+.bg-img{background-size:cover;background-position:center center;background-repeat:no-repeat}
+.page-btn1,.page-btn2{padding:9px 26px;font-weight:500;border-radius:4px;-webkit-box-shadow:0 3px 6px rgba(0,0,0,.5);box-shadow:0 3px 6px rgba(0,0,0,.5);font-family:'Gill Sans';color:#fff;font-size:18px;text-transform:uppercase;-webkit-transition:.4s;-o-transition:.4s;transition:.4s}
+.page-btn1:hover,.page-btn2:hover{color:#fff}
+.page-btn1{background:#00ccc4}
+.page-btn1:hover{background:#000;-webkit-box-shadow:0 0;box-shadow:0 0}
+.page-btn2{background:#000}
+.page-btn2:hover{background:#00ccc4;-webkit-box-shadow:0 0;box-shadow:0 0}
+.page-h2{text-transform:uppercase;font-size:67px}
+.page-p{padding:0 0 30px}
+.pz{position:absolute;z-index:-1}
+.pz-2{position:relative;z-index:2}
+.bg-color{background-color:#f7f7f7}
+.sec-title-1{margin-bottom:40px}
+.sec-title-1 span{text-transform:uppercase;padding-bottom:15px;display:block}
+.sec-title-1 h2{text-transform:uppercase;font-size:67px}
+.sec-title-1 p{width:32%}
+.sec-title-2{text-align:center;margin-bottom:40px}
+.sec-title-2 h2{font-size:60px;text-transform:uppercase}
+.sec-title-2 p{width:40%;margin:auto}
+.sec-title-3{text-align:left!important}
+.sec-title-3 h2{font-size:50px;text-transform:uppercase}
+.sec-title-3 p{padding-top:7px}
+.stage-no{color:#58cacc;font-size:15px;text-transform:uppercase;font-weight:500;margin-bottom:10px;display:block}

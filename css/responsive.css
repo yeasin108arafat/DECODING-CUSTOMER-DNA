@@ -1,0 +1,196 @@
+@media all and (max-width:1100px){
+    .header-content{display:block}
+    .menu-area ul{display:block}
+    .logo-area{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}
+    .close-btn{cursor:pointer;position:relative;height:45px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
+    .single-bar{height:2px;background:#fff;width:35px;margin:4px 0}
+    .close-that .bar1{-webkit-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg);top:20px;position:absolute;left:0;margin:0;-webkit-transition:.3s;-o-transition:.3s;transition:.3s}
+    .close-that .bar2{opacity:0;-webkit-transition:.3s;-o-transition:.3s;transition:.3s}
+    .close-that .bar3{margin:0;top:20px;right:0;position:absolute;-webkit-transform:rotate(-45deg);-ms-transform:rotate(-45deg);transform:rotate(-45deg);-webkit-transition:all .3s ease-in-out;-o-transition:all .3s ease-in-out;transition:all .3s ease-in-out}
+    .menu-area ul li{padding:10px 0}
+    .menu-area{height:100vh;display:none}
+    .hide-body{overflow:hidden}
+    }
+    @media all and (max-width:990px){
+    .banner-content.row.d-flex-2{-webkit-box-orient:vertical;-webkit-box-direction:reverse;-ms-flex-direction:column-reverse;flex-direction:column-reverse}
+    .banner-right{text-align:center}
+    .sec-padd-80{padding-top:50px;padding-bottom:50px}
+    .about-content.row.d-flex-2{-webkit-box-orient:vertical;-webkit-box-direction:reverse;-ms-flex-direction:column-reverse;flex-direction:column-reverse}
+    .about-right{text-align:center}
+    .feature-area{padding:40px 0}
+    .sec-title-1 p{width:70%}
+    .feature-img img{height:200px}
+    .feature-details{padding:15px}
+    .feature-details h4{font-size:20px}
+    .footer-logo{text-align:center;padding-bottom:23px}
+    .footer-logo img{margin-bottom:0}
+    .footer-area{padding:40px 0 50px}
+    .sec-title-2{text-align:center;margin-bottom:20px}
+    .sec-padd-60{padding-top:40px;padding-bottom:40px}
+    .why-banner-area .sec-title-2 p{width:85%!important}
+    .single-benefit{height:auto;padding:15px;margin-bottom:15px}
+    .benefit-head{display:-webkit-box;display:-ms-flexbox;display:flex;padding-bottom:15px;-webkit-box-orient:vertical;-webkit-box-direction:reverse;-ms-flex-direction:column-reverse;flex-direction:column-reverse;text-align:center}
+    .all-covers{width:80%}
+    .request-form-area{padding:45px 0}
+    .request-left{padding-bottom:15px}
+    .request-form form input[type=submit]{margin-top:10px}
+    .work-banner-area{padding:50px 0}
+    .positon-area{padding:50px 0}
+    .sec-title-2 p{width:70%}
+    .solution-bg-2.pz{top:0;width:160px}
+    .solution-banner-right{text-align:center;width:50%;margin:0 auto}
+    .con-bg-1.pz{display:none}
+    .pur-right img{width:50%;margin-top:30px}
+    .customer-right,.pur-right,.reten-left{text-align:center}
+    .reten-left img{padding:40px 0;margin:0 auto;width:65%}
+    .customer-right img{width:50%}
+    .single-con-step{width:100%;margin-bottom:15px}
+    .con-steps.d-flex-2{display:block}
+    .con-steps{margin-top:0}
+    .con-right>p{padding-bottom:15px}
+    .insight-bg2.pz{width:30%}
+    .insight-bg1.pz{width:50%}
+    .insight-area{padding:50px 0 50px 0}
+    .insight-area .page-btn2{margin-top:15px;margin-bottom:30px!important}
+    .ready-bg4.pz{width:50%}
+    .insight-title{width:100%}
+    .all-details{padding-top:20px}
+    .inisight_1-bg5.pz{display:none}
+    .inisight_1-bg1.pz{width:35%}
+    .contact-form-area.pz-2.bg-color{padding:50px 0 70px 0}
+    .contact-form-content form{width:100%;margin-top:15px}
+    .contact-bg3.pz{display:none}
+    .contact-bg6.pz{left:unset;right:0;bottom:0;width:50%}
+    .address-right{padding-top:30px}
+    .sec-title-2{margin-bottom:0}
+    .contact-single-block ol,.contact-single-block ul{margin-bottom:0!important}
+    .whay-banner-bg7.pz{display:none}
+    }
+    @media all and (max-width:768px){
+    .page-h2{font-size:56px}
+    .banner-left p{padding:0 0 15px}
+    .about-right img{width:80%}
+    .page-h2{font-size:48px}
+    .about-bg5{display:none}
+    .about-bg4{bottom:65px;right:0}
+    .feature-bg5{width:25%}
+    .feature-img img{height:250px}
+    .feature-bg4{top:25px;width:30%}
+    .sec-title-1 h2{font-size:56px}
+    .sec-title-1 span{padding-bottom:0}
+    .feature-bg6{bottom:-85px;width:50%}
+    .request-content h2{font-size:56px}
+    .single-footer-menu{margin-bottom:30px}
+    .single-footer-menu form{width:50%}
+    .page-btn1,.page-btn2{padding:9px 18px;font-size:15px}
+    .banner-btns a{margin-right:10px}
+    .banner-right img{width:50%}
+    .sec-title-2 h2{font-size:56px}
+    .contact-detail-content>p{padding-bottom:10px}
+    .con_1-bg1.pz{width:50%}
+    .con_1-bg5.pz{right:10px;top:0}
+    .contact-single-block h3{font-size:20px;padding-bottom:10px}
+    .contact-single-block ol,.contact-single-block ul{margin-left:20px!important}
+    .contact-single-block{margin-bottom:0}
+    .con_1-bg2.pz{bottom:7px}
+    .contact-details-2 .contact-single-block ol{margin-bottom:0!important}
+    .con_2_1-bg.pz{bottom:24px}
+    .con_2_3-bg.pz{bottom:28px}
+    .con_2_2-bg.pz{top:0}
+    .contact-bg7.pz{left:0}
+    .insight-title h2{font-size:23px}
+    .insight-title p{padding-top:10px}
+    .all-details h3{font-size:22px;padding-bottom:0}
+    .all-details p{padding-bottom:10px}
+    .inisight_1-bg3.pz{top:-91px}
+    .ready-area.bg-color{padding:40px 0}
+    .inisight_1-bg6.pz{bottom:50px}
+    .ready-bg4.pz{top:-76px}
+    .solution-bg-1.pz{top:0;right:0}
+    .acquation-right{padding-top:15px}
+    .acquation-right ul{margin-bottom:15px!important}
+    .customer-right img{width:60%}
+    .know-area{padding:50px 0}
+    .reten-bg4.pz{left:0}
+    .whay-banner-bg2.pz{z-index:-2;width:50%}
+    .whay-banner-bg3.pz{top:0}
+    .why-banner-area .sec-title-2 p{width:100%!important}
+    .whay-banner-bg7.pz{display:none}
+    .all-covers{width:100%}
+    .single-covers{width:125px;height:125px}
+    .single-cover-wrap{margin:8px}
+    .whay-banner-bg8.pz{display:none}
+    .whay-banner-bg11.pz{bottom:-58px;width:50%}
+    .whay-banner-bg10.pz{display:none}
+    .work-bg2.pz{top:10px;right:10px}
+    .work-bg3.pz{bottom:-140px;left:0}
+    .work-bg6.pz{top:-74px;width:50%}
+    .positon-content .page-h2{font-size:56px}
+    .position-middle{padding:15px 0}
+    .position-top{padding:15px}
+    .hide{display:block!important}
+    .show{display:none!important}
+    }
+    @media all and (max-width:575px){
+    .banner-bg2{display:none}
+    .banner-bg1{right:0;bottom:22px}
+    .page-h2{font-size:32px}
+    p{font-size:15px;line-height:22px}
+    .page-btn1,.page-btn2{padding:7px 11px;font-size:14px}
+    .single-partner{margin-bottom:20px}
+    .partner-area{padding:25px 0}
+    .about-right img{width:100%}
+    .about-bg2{top:20px}
+    .about-bg1{top:64px;left:-74px}
+    .about-bg4{bottom:30px;right:0;left:auto}
+    .page-p{padding:0 0 15px}
+    .feature-bg2{top:275px;left:-75%}
+    .sec-title-1 h2{font-size:32px}
+    .sec-title-1 span{padding-bottom:0;font-size:15px}
+    .sec-title-1{margin-bottom:15px}
+    .sec-title-1 p{width:100%}
+    .feature-img img{height:180px}
+    .single-feature{margin-bottom:15px}
+    .demo-bg.pz{display:none}
+    .feature-bg3.pz{left:-46px}
+    .feature-bg6{bottom:-50px}
+    .request-content h2{font-size:36px}
+    .footer-logo img{width:50%}
+    .single-footer-menu ul li a{margin-bottom:4px}
+    .single-footer-menu h4{margin-bottom:5px}
+    .single-footer-menu form{width:100%}
+    .banner-right img{width:70%}
+    .banner-bg1{display:none}
+    .feature-bg2,.feature-bg4{display:none}
+    .logo-area img{width:190px}
+    .solution-bg-2.pz{display:none}
+    .sec-title-2 p{width:100%}
+    .sec-title-2 h2{font-size:35px}
+    .sec-title-2{margin-bottom:10px}
+    .solution-banner-right{width:80%}
+    .sec-title-3 h2{font-size:40px}
+    .sec-title-3 p{padding-top:0}
+    .stage-no{margin-bottom:0}
+    .single-con-step{margin-left:0}
+    .all-purchages{padding:15px}
+    .all-purchages h5{font-size:16px}
+    .pur-right img{width:90%}
+    .reten-bg2.pz{top:15px}
+    .reten-bottom-menu{margin-left:0}
+    .customer-right img{width:90%}
+    .know-content h2{padding-bottom:7px}
+    .whay-banner-bg3.pz{display:none}
+    .benefit-head h5{font-size:17px}
+    .whay-banner-bg9.pz{display:none}
+    .all-medias ul{display:block!important}
+    .all-medias ul li{padding:6px 0}
+    .contact-form-content form textarea{height:100px}
+    .request-bg1.pz{display:none}
+    .request-form-area{padding:25px 0}
+    .request-form form input[type=checkbox]{margin-bottom:40px}
+    .list-content{padding-left:10px}
+    .contact-form-content form{padding:15px}
+    }
+    @media all and (max-width:360px){
+    .reten-right{padding:15px}
+    }
